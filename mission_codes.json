@@ -1,0 +1,74 @@
+{
+  "missions": [
+    {
+      "mission_code": "7392841056",
+      "status": "ACTIVE",
+      "agent": "Agent ZERO",
+      "clearance_level": "ULTRA BLACK",
+      "message": "تم إنجاز المهمة بنجاح"
+    },
+    {
+      "mission_code": "4829017365",
+      "status": "ACTIVE",
+      "agent": "Agent ALPHA",
+      "clearance_level": "TOP SECRET",
+      "message": "تم تأكيد المهمة"
+    },
+    {
+      "mission_code": "9501732846",
+      "status": "ACTIVE",
+      "agent": "Agent BRAVO",
+      "clearance_level": "SECRET",
+      "message": "المهمة قيد الإغلاق"
+    },
+    {
+      "mission_code": "1648273905",
+      "status": "ACTIVE",
+      "agent": "Agent VIPER",
+      "clearance_level": "TOP SECRET",
+      "message": "تم الوصول للهدف"
+    },
+    {
+      "mission_code": "8073159462",
+      "status": "ACTIVE",
+      "agent": "Agent GHOST",
+      "clearance_level": "SECRET",
+      "message": "المهمة نجحت بدون تتبع"
+    },
+    {
+      "mission_code": "2937461805",
+      "status": "DISABLED",
+      "agent": "UNKNOWN",
+      "clearance_level": "NONE",
+      "message": "هذه المهمة ملغاة"
+    },
+    {
+      "mission_code": "5719084632",
+      "status": "ACTIVE",
+      "agent": "Agent SHADOW",
+      "clearance_level": "CONFIDENTIAL",
+      "message": "تم تأكيد البيانات"
+    },
+    {
+      "mission_code": "6804921573",
+      "status": "ACTIVE",
+      "agent": "Agent FALCON",
+      "clearance_level": "SECRET",
+      "message": "العملية تمت بنجاح"
+    },
+    {
+      "mission_code": "9146073528",
+      "status": "ACTIVE",
+      "agent": "Agent TITAN",
+      "clearance_level": "TOP SECRET",
+      "message": "تم اختراق الهدف"
+    },
+    {
+      "mission_code": "3057189462",
+      "status": "DISABLED",
+      "agent": "UNKNOWN",
+      "clearance_level": "NONE",
+      "message": "المهمة موقوفة أمنيًا"
+    }
+  ]
+}
